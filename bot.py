@@ -13,8 +13,8 @@ from telegram.ext import (
 )
 
 # --- CONFIGURATION ---
-TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN", "9056194287:AAG8iT6zUv42W0-g9fC6rqPkgRBadDZ3axY")
-TRACKING_API_KEY = os.getenv("TRACKING_API_KEY", "1jyfby4k-gwy2-nhrf-5fxp-wzzlf2d03f8m")
+TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN", "paste here")
+TRACKING_API_KEY = os.getenv("TRACKING_API_KEY", "paste here")
 LOCAL_TZ = ZoneInfo("Europe/London")  # Automatically tracks GMT and BST
 
 # Add allowed @usernames (without @, case-insensitive) and/or numeric user IDs.
